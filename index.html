@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegalAI - AI-Powered Legal Document Intelligence</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/phosphor-icons"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 0. PAGE LOADER -->
+    <div class="page-loader" id="page-loader">
+        <div class="loader-content">
+            <i class="ph-scales loader-icon"></i>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- 2. NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <div class="brand">
+                <i class="ph-scales brand-icon"></i>
+                <span class="brand-name">LegalAI</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#app-demo">Chatbot</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-primary" id="nav-cta">Analyze Document</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="trust-badge">
+                    <i class="ph-shield-check"></i> Enterprise-Grade Legal Intelligence
+                </div>
+                <h1 class="hero-headline">AI-Powered<br>Legal Document Intelligence</h1>
+                <p class="hero-subtext">Automate legal document review, extract critical insights, and identify potential risks with unprecedented precision. The most reliable AI platform for legal professionals.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" id="hero-cta-analyze">Analyze Document</button>
+                    <button class="btn-outline" id="hero-cta-features">View Features</button>
+                </div>
+            </div>
+            <div class="hero-mockup-col">
+                <div class="hero-mockup">
+                    <div class="mockup-window">
+                        <div class="mockup-header">
+                            <div class="mockup-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="mockup-title">Legal Desk Assistant</div>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-chat">
+                                <div class="msg ai-msg fade-in">
+                                    <div class="avatar-bx"><i class="ph-scales"></i></div>
+                                    <div class="msg-bubble">I've analyzed the uploaded Sale Deed. I've found <strong>1 missing signature</strong> on page 4 and identified a potential discrepancy in the property boundaries mentioned.</div>
+                                </div>
+                                <div class="msg user-msg fade-in" style="animation-delay: 0.5s;">
+                                    <div class="msg-bubble">Can you highlight the boundary discrepancy?</div>
+                                </div>
+                                <div class="msg ai-msg fade-in" style="animation-delay: 1s;">
+                                    <div class="avatar-bx"><i class="ph-scales"></i></div>
+                                    <div class="msg-bubble">Certainly. Clause 4(b) states the eastern boundary is adjacent to Survey No. 42, but the attached schedule mentions Survey No. 45.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TRUST / CREDIBILITY SECTION -->
+    <section class="trust-section bg-light">
+        <div class="container trust-container">
+            <div class="trust-item">
+                <i class="ph-check-circle"></i> Built for accuracy
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+                <i class="ph-lock-key"></i> Secure document processing
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+                <i class="ph-file-magnifying-glass"></i> Designed for legal clarity
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FEATURES SECTION -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Legal Intelligence</h2>
+                <p>Everything you need to analyze, verify, and understand complex legal documents in seconds.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph-file-search"></i></div>
+                    <h3>Document Analysis</h3>
+                    <p>Instantly extract key clauses, entities, and obligations from lengthy contracts and deeds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph-warning"></i></div>
+                    <h3>Missing Info Detection</h3>
+                    <p>Automatically identify missing signatures, dates, or mandatory statutory clauses.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph-chat-circle-text"></i></div>
+                    <h3>Legal Query Chat</h3>
+                    <p>Ask sophisticated questions about specific documents and get accurate, legally sound answers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph-lightbulb"></i></div>
+                    <h3>Smart Suggestions</h3>
+                    <p>Receive context-aware recommendations for drafting and amending legal agreements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph-files"></i></div>
+                    <h3>Multi-format Upload</h3>
+                    <p>Seamlessly process PDFs, scanned images, and Word documents with high-accuracy OCR.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph-shield-check"></i></div>
+                    <h3>Compliance Verification</h3>
+                    <p>Ensure documents meet state-specific regulations and registration requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS -->
+    <section id="how-it-works" class="how-it-works section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>A streamlined workflow designed for maximum efficiency and security.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Upload Document</h3>
+                        <p>Securely upload your legal files via our encrypted drag-and-drop interface.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>AI Analysis</h3>
+                        <p>Our intelligent engine parses the text, extracts structured data, and flags risks.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Review Insights</h3>
+                        <p>Use the interactive chat to query the document and review the detailed insights report.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. DOCUMENT UPLOAD + CHAT UI -->
+    <section id="app-demo" class="app-demo section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experience the Workspace</h2>
+                <p>A clean, structured interface built for focused legal review.</p>
+            </div>
+            <div class="app-ui-wrapper">
+                <div class="app-ui">
+
+                    <!-- Right: Chat UI -->
+                    <div class="app-chat-panel">
+                        <div class="panel-header pt-border">
+                            <h3>Legal Assistant</h3>
+                            <div class="status-indicator">
+                                <span class="status-dot"></span> Online
+                            </div>
+                        </div>
+                        <div class="chat-area">
+                            <div class="chat-msg ai-msg">
+                                <div class="chat-avatar"><i class="ph-scales"></i></div>
+                                <div class="chat-bubble">I've completed the review of <strong>Agreement_v2.pdf</strong>. What specific aspects would you like me to clarify?</div>
+                            </div>
+                            <div class="chat-msg user-msg">
+                                <div class="chat-bubble">Are there any unusually broad indemnity clauses?</div>
+                            </div>
+                            <div class="chat-msg ai-msg">
+                                <div class="chat-avatar"><i class="ph-scales"></i></div>
+                                <div class="chat-bubble">Yes. Clause 8.2 requires the party to indemnify against "any and all claims, whether foreseeable or not," which is exceptionally broad. I recommend capping the liability to direct damages.</div>
+                            </div>
+                        </div>
+                        <div class="chat-input-area">
+                            <div class="chat-input-box">
+                                <button class="btn-icon"><i class="ph-paperclip"></i></button>
+                                <input type="text" placeholder="Ask a question about the document...">
+                                <button class="btn-icon primary-text"><i class="ph-paper-plane-right"></i></button>
+                            </div>
+                            <div class="disclaimer">AI insights do not constitute formal legal advice.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="brand">
+                    <i class="ph-scales brand-icon"></i>
+                    <span class="brand-name">LegalAI</span>
+                </div>
+                <p>Enterprise-grade document intelligence for modern legal teams.</p>
+                <div style="margin-top: 24px; color: var(--text-secondary);">
+                    <p style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;"><i class="ph-envelope-simple"></i> contact@legalai.com</p>
+                    <p style="display: flex; align-items: center; gap: 8px;"><i class="ph-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Security</a>
+                    <a href="#">Pricing</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Security Practices</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 LegalAI Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 8. FULLSCREEN ASSISTANT OVERLAY -->
+    <div id="fs-assistant-overlay" class="fs-overlay">
+        <div class="fs-loader" id="fs-loader">
+            <i class="ph-spinner-gap fs-spin-anim"></i>
+            <p>Initializing Secure Workspace...</p>
+        </div>
+        <div class="fs-assistant-panel" id="fs-assistant-panel">
+            <div class="panel-header pt-border">
+                <h3>Enterprise Legal Assistant</h3>
+                <div class="fs-header-actions">
+                    <div class="status-indicator">
+                        <span class="status-dot"></span> Secure Session
+                    </div>
+                    <button class="btn-icon" id="btn-close-fs"><i class="ph-x"></i></button>
+                </div>
+            </div>
+            <div class="fs-chat-layout">
+                <div class="app-upload-panel fs-upload-panel">
+                    <div class="panel-header">
+                        <h3>Document Repository</h3>
+                    </div>
+                    <div class="upload-dropzone" style="margin-top: 24px;">
+                        <i class="ph-upload-simple upload-icon"></i>
+                        <p>Drag & drop files here</p>
+                        <span class="upload-hint">Supports PDF, DOCX, PNG up to 50MB</span>
+                        <div class="or-divider" style="margin: 20px 0; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-muted); font-size: 0.8rem;">
+                            <span style="height: 1px; background: var(--border-light); width: 40px;"></span>
+                            OR
+                            <span style="height: 1px; background: var(--border-light); width: 40px;"></span>
+                        </div>
+                        <button class="btn-outline btn-sm">Browse Files</button>
+                    </div>
+                </div>
+                <div class="chat-area" id="fs-chat-area">
+                    <div class="chat-msg ai-msg">
+                        <div class="chat-avatar"><i class="ph-scales"></i></div>
+                        <div class="chat-bubble">I've synced your document context. We are now in a dedicated fullscreen session. How can I assist you with your legal query?</div>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area fs-input-area">
+                <div class="chat-input-box fs-input-box">
+                    <button class="btn-icon"><i class="ph-paperclip"></i></button>
+                    <input type="text" id="fs-chat-input" placeholder="Query the clause, ask for missing details, or verify compliance...">
+                    <button class="btn-icon primary-text" id="fs-btn-send"><i class="ph-paper-plane-right"></i></button>
+                </div>
+                <div class="disclaimer">AI insights do not constitute formal legal advice. Model answers are generated based on contextual analysis.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
